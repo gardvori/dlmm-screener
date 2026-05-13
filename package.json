@@ -1,0 +1,27 @@
+{
+  "name": "dlmm-screener",
+  "version": "1.0.0",
+  "description": "Meteora DLMM Pool Screener & Analyzer — score pools based on proven trading performance data",
+  "main": "screener.js",
+  "bin": {
+    "dlmm-screener": "./screener.js"
+  },
+  "scripts": {
+    "start": "node screener.js",
+    "test": "node screener.js --top 3"
+  },
+  "keywords": [
+    "solana",
+    "meteora",
+    "dlmm",
+    "lp",
+    "screener",
+    "defi",
+    "trading"
+  ],
+  "author": "Gard / Hermes",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
